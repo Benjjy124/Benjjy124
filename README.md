@@ -1,6 +1,7 @@
 ## Hi there 👋
+🌱 I’m currently learning on boot.dev
 <p align="left">
-  <img src="https://api.boot.dev/v1/users/public/074cf439-19dc-4485-8641-45364d49b27e/thumbnail" >
+  <img src="https://api.boot.dev/v1/users/public/074cf439-19dc-4485-8641-45364d49b27e/thumbnail" | width=500>
 </p>
 <!--
 **Benjjy124/Benjjy124** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
